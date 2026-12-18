@@ -14,7 +14,7 @@ namespace YARG.Input.Bindings
             {
                 ActionStrings.DRUMS_KICK,
                 new ReusableButtonBinding(
-                    ReusableBindingSetTemplates.ELITE_DRUMS[ActionStrings.DRUMS_KICK],
+                    ReusableBindingSetTemplates.MIDI_DRUMKIT[ActionStrings.DRUMS_KICK],
                     new List<ReusableSingleButtonBindingConfig>() {
                         new(ControllerFamily.ComputerKeyboard, ControlStrings.COMPUTER_KEYBOARD_SPACE),
                         new(ControllerFamily.ComputerKeyboard, ControlStrings.COMPUTER_KEYBOARD_LEFT_ALT),
@@ -25,14 +25,14 @@ namespace YARG.Input.Bindings
             {
                 ActionStrings.ELITE_DRUMS_STOMP,
                 new ReusableButtonBinding(
-                    ReusableBindingSetTemplates.ELITE_DRUMS[ActionStrings.ELITE_DRUMS_STOMP],
+                    ReusableBindingSetTemplates.MIDI_DRUMKIT[ActionStrings.ELITE_DRUMS_STOMP],
                     new ReusableSingleButtonBindingConfig(ControllerFamily.ComputerKeyboard, ControlStrings.COMPUTER_KEYBOARD_LEFT_CTRL)
                 )
             },
             {
                 ActionStrings.ELITE_DRUMS_SPLASH,
                 new ReusableButtonBinding(
-                    ReusableBindingSetTemplates.ELITE_DRUMS[ActionStrings.ELITE_DRUMS_SPLASH],
+                    ReusableBindingSetTemplates.MIDI_DRUMKIT[ActionStrings.ELITE_DRUMS_SPLASH],
                     new ReusableSingleButtonBindingConfig(ControllerFamily.ComputerKeyboard, ControlStrings.COMPUTER_KEYBOARD_LEFT_SHIFT)
                 )
             },
@@ -40,14 +40,14 @@ namespace YARG.Input.Bindings
             {
                 ActionStrings.ELITE_DRUMS_SNARE,
                 new ReusableButtonBinding(
-                    ReusableBindingSetTemplates.ELITE_DRUMS[ActionStrings.ELITE_DRUMS_SNARE],
+                    ReusableBindingSetTemplates.MIDI_DRUMKIT[ActionStrings.ELITE_DRUMS_SNARE],
                     new ReusableSingleButtonBindingConfig(ControllerFamily.ComputerKeyboard, ControlStrings.COMPUTER_KEYBOARD_Z)
                 )
             },
             {
                 ActionStrings.ELITE_DRUMS_CLOSED_HI_HAT,
                 new ReusableButtonBinding(
-                    ReusableBindingSetTemplates.ELITE_DRUMS[ActionStrings.ELITE_DRUMS_CLOSED_HI_HAT],
+                    ReusableBindingSetTemplates.MIDI_DRUMKIT[ActionStrings.ELITE_DRUMS_CLOSED_HI_HAT],
                     new ReusableSingleButtonBindingConfig(ControllerFamily.ComputerKeyboard, ControlStrings.COMPUTER_KEYBOARD_S)
                 )
             },
@@ -55,49 +55,49 @@ namespace YARG.Input.Bindings
             {
                 ActionStrings.ELITE_DRUMS_OPEN_HI_HAT,
                 new ReusableButtonBinding(
-                    ReusableBindingSetTemplates.ELITE_DRUMS[ActionStrings.ELITE_DRUMS_OPEN_HI_HAT],
+                    ReusableBindingSetTemplates.MIDI_DRUMKIT[ActionStrings.ELITE_DRUMS_OPEN_HI_HAT],
                     new ReusableSingleButtonBindingConfig(ControllerFamily.ComputerKeyboard, ControlStrings.COMPUTER_KEYBOARD_W)
                 )
             },
             {
                 ActionStrings.ELITE_DRUMS_LEFT_CRASH,
                 new ReusableButtonBinding(
-                    ReusableBindingSetTemplates.ELITE_DRUMS[ActionStrings.ELITE_DRUMS_LEFT_CRASH],
+                    ReusableBindingSetTemplates.MIDI_DRUMKIT[ActionStrings.ELITE_DRUMS_LEFT_CRASH],
                     new ReusableSingleButtonBindingConfig(ControllerFamily.ComputerKeyboard, ControlStrings.COMPUTER_KEYBOARD_D)
                 )
             },
             {
                 ActionStrings.ELITE_DRUMS_TOM_1,
                 new ReusableButtonBinding(
-                    ReusableBindingSetTemplates.ELITE_DRUMS[ActionStrings.ELITE_DRUMS_TOM_1],
+                    ReusableBindingSetTemplates.MIDI_DRUMKIT[ActionStrings.ELITE_DRUMS_TOM_1],
                     new ReusableSingleButtonBindingConfig(ControllerFamily.ComputerKeyboard, ControlStrings.COMPUTER_KEYBOARD_X)
                 )
             },
             {
                 ActionStrings.ELITE_DRUMS_TOM_2,
                 new ReusableButtonBinding(
-                    ReusableBindingSetTemplates.ELITE_DRUMS[ActionStrings.ELITE_DRUMS_TOM_2],
+                    ReusableBindingSetTemplates.MIDI_DRUMKIT[ActionStrings.ELITE_DRUMS_TOM_2],
                     new ReusableSingleButtonBindingConfig(ControllerFamily.ComputerKeyboard, ControlStrings.COMPUTER_KEYBOARD_C)
                 )
             },
             {
                 ActionStrings.ELITE_DRUMS_TOM_3,
                 new ReusableButtonBinding(
-                    ReusableBindingSetTemplates.ELITE_DRUMS[ActionStrings.ELITE_DRUMS_TOM_3],
+                    ReusableBindingSetTemplates.MIDI_DRUMKIT[ActionStrings.ELITE_DRUMS_TOM_3],
                     new ReusableSingleButtonBindingConfig(ControllerFamily.ComputerKeyboard, ControlStrings.COMPUTER_KEYBOARD_V)
                 )
             },
             {
                 ActionStrings.ELITE_DRUMS_RIDE,
                 new ReusableButtonBinding(
-                    ReusableBindingSetTemplates.ELITE_DRUMS[ActionStrings.ELITE_DRUMS_RIDE],
+                    ReusableBindingSetTemplates.MIDI_DRUMKIT[ActionStrings.ELITE_DRUMS_RIDE],
                     new ReusableSingleButtonBindingConfig(ControllerFamily.ComputerKeyboard, ControlStrings.COMPUTER_KEYBOARD_F)
                 )
             },
             {
                 ActionStrings.ELITE_DRUMS_RIGHT_CRASH,
                 new ReusableButtonBinding(
-                    ReusableBindingSetTemplates.ELITE_DRUMS[ActionStrings.ELITE_DRUMS_RIGHT_CRASH],
+                    ReusableBindingSetTemplates.MIDI_DRUMKIT[ActionStrings.ELITE_DRUMS_RIGHT_CRASH],
                     new ReusableSingleButtonBindingConfig(ControllerFamily.ComputerKeyboard, ControlStrings.COMPUTER_KEYBOARD_G)
                 )
             },
@@ -105,28 +105,28 @@ namespace YARG.Input.Bindings
             {
                 ActionStrings.ELITE_DRUMS_4L_RED,
                 new ReusableButtonBinding(
-                    ReusableBindingSetTemplates.ELITE_DRUMS[ActionStrings.ELITE_DRUMS_4L_RED],
+                    ReusableBindingSetTemplates.MIDI_DRUMKIT[ActionStrings.ELITE_DRUMS_4L_RED],
                     new ReusableSingleButtonBindingConfig(ControllerFamily.ComputerKeyboard, ControlStrings.COMPUTER_KEYBOARD_Z)
                 )
             },
             {
                 ActionStrings.ELITE_DRUMS_4L_YTOM,
                 new ReusableButtonBinding(
-                    ReusableBindingSetTemplates.ELITE_DRUMS[ActionStrings.ELITE_DRUMS_4L_YTOM],
+                    ReusableBindingSetTemplates.MIDI_DRUMKIT[ActionStrings.ELITE_DRUMS_4L_YTOM],
                     new ReusableSingleButtonBindingConfig(ControllerFamily.ComputerKeyboard, ControlStrings.COMPUTER_KEYBOARD_X)
                 )
             },
             {
                 ActionStrings.ELITE_DRUMS_4L_BTOM,
                 new ReusableButtonBinding(
-                    ReusableBindingSetTemplates.ELITE_DRUMS[ActionStrings.ELITE_DRUMS_4L_BTOM],
+                    ReusableBindingSetTemplates.MIDI_DRUMKIT[ActionStrings.ELITE_DRUMS_4L_BTOM],
                     new ReusableSingleButtonBindingConfig(ControllerFamily.ComputerKeyboard, ControlStrings.COMPUTER_KEYBOARD_C)
                 )
             },
             {
                 ActionStrings.ELITE_DRUMS_4L_GTOM,
                 new ReusableButtonBinding(
-                    ReusableBindingSetTemplates.ELITE_DRUMS[ActionStrings.ELITE_DRUMS_4L_GTOM],
+                    ReusableBindingSetTemplates.MIDI_DRUMKIT[ActionStrings.ELITE_DRUMS_4L_GTOM],
                     new ReusableSingleButtonBindingConfig(ControllerFamily.ComputerKeyboard, ControlStrings.COMPUTER_KEYBOARD_V)
                 )
             },
@@ -134,21 +134,21 @@ namespace YARG.Input.Bindings
             {
                 ActionStrings.ELITE_DRUMS_4L_YCYM,
                 new ReusableButtonBinding(
-                    ReusableBindingSetTemplates.ELITE_DRUMS[ActionStrings.ELITE_DRUMS_4L_YCYM],
+                    ReusableBindingSetTemplates.MIDI_DRUMKIT[ActionStrings.ELITE_DRUMS_4L_YCYM],
                     new ReusableSingleButtonBindingConfig(ControllerFamily.ComputerKeyboard, ControlStrings.COMPUTER_KEYBOARD_S)
                 )
             },
             {
                 ActionStrings.ELITE_DRUMS_4L_BCYM,
                 new ReusableButtonBinding(
-                    ReusableBindingSetTemplates.ELITE_DRUMS[ActionStrings.ELITE_DRUMS_4L_BCYM],
+                    ReusableBindingSetTemplates.MIDI_DRUMKIT[ActionStrings.ELITE_DRUMS_4L_BCYM],
                     new ReusableSingleButtonBindingConfig(ControllerFamily.ComputerKeyboard, ControlStrings.COMPUTER_KEYBOARD_D)
                 )
             },
             {
                 ActionStrings.ELITE_DRUMS_4L_GCYM,
                 new ReusableButtonBinding(
-                    ReusableBindingSetTemplates.ELITE_DRUMS[ActionStrings.ELITE_DRUMS_4L_GCYM],
+                    ReusableBindingSetTemplates.MIDI_DRUMKIT[ActionStrings.ELITE_DRUMS_4L_GCYM],
                     new ReusableSingleButtonBindingConfig(ControllerFamily.ComputerKeyboard, ControlStrings.COMPUTER_KEYBOARD_F)
                 )
             },
@@ -156,7 +156,7 @@ namespace YARG.Input.Bindings
             {
                 ActionStrings.ELITE_DRUMS_5L_RED,
                 new ReusableButtonBinding(
-                    ReusableBindingSetTemplates.ELITE_DRUMS[ActionStrings.ELITE_DRUMS_5L_RED],
+                    ReusableBindingSetTemplates.MIDI_DRUMKIT[ActionStrings.ELITE_DRUMS_5L_RED],
                     new ReusableSingleButtonBindingConfig(ControllerFamily.ComputerKeyboard, ControlStrings.COMPUTER_KEYBOARD_Z)
                 )
             },
@@ -164,7 +164,7 @@ namespace YARG.Input.Bindings
             {
                 ActionStrings.ELITE_DRUMS_5L_YELLOW,
                 new ReusableButtonBinding(
-                    ReusableBindingSetTemplates.ELITE_DRUMS[ActionStrings.ELITE_DRUMS_5L_YELLOW],
+                    ReusableBindingSetTemplates.MIDI_DRUMKIT[ActionStrings.ELITE_DRUMS_5L_YELLOW],
                     new ReusableSingleButtonBindingConfig(ControllerFamily.ComputerKeyboard, ControlStrings.COMPUTER_KEYBOARD_X)
                 )
             },
@@ -172,7 +172,7 @@ namespace YARG.Input.Bindings
             {
                 ActionStrings.ELITE_DRUMS_5L_BLUE,
                 new ReusableButtonBinding(
-                    ReusableBindingSetTemplates.ELITE_DRUMS[ActionStrings.ELITE_DRUMS_5L_BLUE],
+                    ReusableBindingSetTemplates.MIDI_DRUMKIT[ActionStrings.ELITE_DRUMS_5L_BLUE],
                     new ReusableSingleButtonBindingConfig(ControllerFamily.ComputerKeyboard, ControlStrings.COMPUTER_KEYBOARD_C)
                 )
             },
@@ -180,7 +180,7 @@ namespace YARG.Input.Bindings
             {
                 ActionStrings.ELITE_DRUMS_5L_ORANGE,
                 new ReusableButtonBinding(
-                    ReusableBindingSetTemplates.ELITE_DRUMS[ActionStrings.ELITE_DRUMS_5L_ORANGE],
+                    ReusableBindingSetTemplates.MIDI_DRUMKIT[ActionStrings.ELITE_DRUMS_5L_ORANGE],
                     new ReusableSingleButtonBindingConfig(ControllerFamily.ComputerKeyboard, ControlStrings.COMPUTER_KEYBOARD_V)
                 )
             },
@@ -188,7 +188,7 @@ namespace YARG.Input.Bindings
             {
                 ActionStrings.ELITE_DRUMS_5L_GREEN,
                 new ReusableButtonBinding(
-                    ReusableBindingSetTemplates.ELITE_DRUMS[ActionStrings.ELITE_DRUMS_5L_GREEN],
+                    ReusableBindingSetTemplates.MIDI_DRUMKIT[ActionStrings.ELITE_DRUMS_5L_GREEN],
                     new ReusableSingleButtonBindingConfig(ControllerFamily.ComputerKeyboard, ControlStrings.COMPUTER_KEYBOARD_B)
                 )
             },

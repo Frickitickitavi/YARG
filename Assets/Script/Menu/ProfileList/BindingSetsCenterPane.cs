@@ -254,7 +254,7 @@ namespace YARG.Menu.ProfileList
             var template = ReusableBindingSetTemplates.GetTemplate(bindingSet.Mode);
             var controls = LayoutHelper.GetAllControlsForControllerFamily(_profilesMenu.CurrentBindingSetFilter);
 
-            foreach (var (action, info) in template)
+            foreach (var (action, info) in template.Bindings)
             {
                 switch (info.Type)
                 {

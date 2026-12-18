@@ -23,27 +23,43 @@ namespace YARG.Input.Bindings
         public int Action { get; }
         public string Key { get; }
         public string LeftyLocalizationKey { get; }
+        public string? Grouping { get; }
 
         // Whether to prompt for this action during quick-binding. True by default; set to false for unnecessary
         // actions like solo frets
         public bool QuickBind { get; }
 
-        public InputActionInfo(string localizationKey, BindingType type, int action, bool quickBind = true)
-            : this(localizationKey, localizationKey, type, action, quickBind) { }
+        public InputActionInfo(string localizationKey, BindingType type, int action, bool quickBind = true, string grouping = null)
+            : this(localizationKey, localizationKey, type, action, quickBind, grouping) { }
 
-        public InputActionInfo(string localizationKey, string leftyLocalizationKey, BindingType type, int action, bool quickBind = true)
+        public InputActionInfo(string localizationKey, string leftyLocalizationKey, BindingType type, int action, bool quickBind = true, string grouping = null)
         {
             Key = localizationKey;
             LeftyLocalizationKey = leftyLocalizationKey;
             Type = type;
             Action = action;
             QuickBind = quickBind;
+            Grouping = grouping;
         }
+    }
+
+    public struct ReusableBindingSetTemplate
+    {
+        public Dictionary<string, InputActionInfo> Bindings;
+        public List<string>? Groupings;
+
+        public ReusableBindingSetTemplate(Dictionary<string, InputActionInfo> bindings, List<string> groupings = null)
+        {
+            Bindings = bindings;
+            Groupings = groupings;
+        }
+
+        public readonly InputActionInfo this[string key] => Bindings[key];
     }
 
     public static partial class ReusableBindingSetTemplates
     {
-        public static Dictionary<string, InputActionInfo> GetTemplate(GameMode? mode)
+        public static ReusableBindingSetTemplate GetTemplate(GameMode? mode)
         {
             return mode switch {
                 GameMode.Menu =>            MENU,
@@ -52,7 +68,7 @@ namespace YARG.Input.Bindings
                 GameMode.FourLaneDrums =>   FOUR_LANE_DRUMKIT,
                 GameMode.FiveLaneDrums =>   FIVE_LANE_DRUMKIT,
                 GameMode.ProKeys =>         KEYS,
-                GameMode.EliteDrums =>      ELITE_DRUMS,
+                GameMode.EliteDrums =>      MIDI_DRUMKIT,
                 GameMode.Vocals or GameMode.PartyVocals => VOCALS,
                 _ =>                        new()
             };
@@ -65,7 +81,7 @@ namespace YARG.Input.Bindings
 
             var template = GetTemplate(mode);
 
-            foreach (var (key, info) in template)
+            foreach (var (key, info) in template.Bindings)
             {
                 bindingSet.AddBinding(key, info.Type switch
                 {

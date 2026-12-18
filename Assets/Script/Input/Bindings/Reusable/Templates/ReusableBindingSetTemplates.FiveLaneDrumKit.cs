@@ -8,7 +8,7 @@ namespace YARG.Input.Bindings
 {
     public static partial class ReusableBindingSetTemplates
     {
-        public static Dictionary<string, InputActionInfo> FIVE_LANE_DRUMKIT = new()
+        private static Dictionary<string, InputActionInfo> FIVE_LANE_DRUMKIT_BINDINGS = new()
         {
             { ActionStrings.DRUMS_KICK,                 new(ActionStrings.DRUMS_KICK,               BindingType.Impulse, (int) DrumsAction.Kick) },
 
@@ -18,5 +18,7 @@ namespace YARG.Input.Bindings
             { ActionStrings.FIVE_DRUMS_ORANGE_CYMBAL,   new(ActionStrings.FIVE_DRUMS_ORANGE_CYMBAL, BindingType.Impulse, (int) DrumsAction.OrangeCymbal) },
             { ActionStrings.FIVE_DRUMS_GREEN_PAD,       new(ActionStrings.FIVE_DRUMS_GREEN_PAD,     BindingType.Impulse, (int) DrumsAction.GreenDrum) },
         };
+
+        public static ReusableBindingSetTemplate FIVE_LANE_DRUMKIT = new(FIVE_LANE_DRUMKIT_BINDINGS);
     }
 }

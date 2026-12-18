@@ -7,7 +7,7 @@ namespace YARG.Input.Bindings
 
     public static partial class ReusableBindingSetTemplates
     {
-        public static Dictionary<string, InputActionInfo> MENU = new()
+        private static Dictionary<string, InputActionInfo> MENU_BINDINGS = new()
         {
             { ActionStrings.MENU_START,            new(ActionStrings.MENU_START,          BindingType.Button, (int)MenuAction.Start) },
             { ActionStrings.MENU_SELECT,           new(ActionStrings.MENU_SELECT,         BindingType.Button, (int)MenuAction.Select) },
@@ -23,5 +23,7 @@ namespace YARG.Input.Bindings
             { ActionStrings.MENU_SEARCH,           new(ActionStrings.MENU_SEARCH,         BindingType.Button, (int)MenuAction.Search) },
             { ActionStrings.MENU_SELECT_ARTIST,    new(ActionStrings.MENU_SELECT_ARTIST,  BindingType.Button, (int)MenuAction.SelectArtist) },
         };
+
+        public static ReusableBindingSetTemplate MENU = new(MENU_BINDINGS);
     }
 }

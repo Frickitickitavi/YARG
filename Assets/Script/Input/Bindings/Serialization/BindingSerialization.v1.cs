@@ -151,7 +151,7 @@ namespace YARG.Input.Serialization
 
                 // Flesh out any empty bindings from the template so we don't get KeyNotFound exceptions later
                 var template = ReusableBindingSetTemplates.GetTemplate(mode);
-                foreach (var templateAction in template.Keys)
+                foreach (var templateAction in template.Bindings.Keys)
                 {
                     if (!reusableBindingSet!.Bindings.ContainsKey(templateAction))
                     {

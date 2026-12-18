@@ -27,7 +27,7 @@ namespace YARG.Menu.ScoreScreen
 
             var template = ReusableBindingSetTemplates.GetTemplate(Player.Profile.CurrentInstrument.ToNativeGameMode());
 
-            foreach (var actionInfo in template.Values)
+            foreach (var actionInfo in template.Bindings.Values)
             {
                 if (Stats.OverhitsByAction.TryGetValue(actionInfo.Action, out int count))
                 {

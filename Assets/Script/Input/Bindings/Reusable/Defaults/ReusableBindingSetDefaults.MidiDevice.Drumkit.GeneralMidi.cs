@@ -71,7 +71,7 @@ namespace YARG.Input.Bindings
             {
                 ActionStrings.DRUMS_KICK,
                 new ReusableButtonBinding(
-                    ReusableBindingSetTemplates.ELITE_DRUMS[ActionStrings.DRUMS_KICK],
+                    ReusableBindingSetTemplates.MIDI_DRUMKIT[ActionStrings.DRUMS_KICK],
                     GENERAL_MIDI_KICKS
                 )
             },
@@ -79,7 +79,7 @@ namespace YARG.Input.Bindings
             {
                 ActionStrings.ELITE_DRUMS_STOMP,
                 new ReusableButtonBinding(
-                    ReusableBindingSetTemplates.ELITE_DRUMS[ActionStrings.ELITE_DRUMS_STOMP],
+                    ReusableBindingSetTemplates.MIDI_DRUMKIT[ActionStrings.ELITE_DRUMS_STOMP],
                     GENERAL_MIDI_STOMP
                 )
             },
@@ -87,14 +87,14 @@ namespace YARG.Input.Bindings
             {
                 ActionStrings.ELITE_DRUMS_SNARE,
                 new ReusableButtonBinding(
-                    ReusableBindingSetTemplates.ELITE_DRUMS[ActionStrings.ELITE_DRUMS_SNARE],
+                    ReusableBindingSetTemplates.MIDI_DRUMKIT[ActionStrings.ELITE_DRUMS_SNARE],
                     GENERAL_MIDI_SNARES
                 )
             },
             {
                 ActionStrings.ELITE_DRUMS_CLOSED_HI_HAT,
                 new ReusableButtonBinding(
-                    ReusableBindingSetTemplates.ELITE_DRUMS[ActionStrings.ELITE_DRUMS_CLOSED_HI_HAT],
+                    ReusableBindingSetTemplates.MIDI_DRUMKIT[ActionStrings.ELITE_DRUMS_CLOSED_HI_HAT],
                     GENERAL_MIDI_CLOSED_HAT
                 )
             },
@@ -102,133 +102,133 @@ namespace YARG.Input.Bindings
             {
                 ActionStrings.ELITE_DRUMS_OPEN_HI_HAT,
                 new ReusableButtonBinding(
-                    ReusableBindingSetTemplates.ELITE_DRUMS[ActionStrings.ELITE_DRUMS_OPEN_HI_HAT],
+                    ReusableBindingSetTemplates.MIDI_DRUMKIT[ActionStrings.ELITE_DRUMS_OPEN_HI_HAT],
                     GENERAL_MIDI_OPEN_HAT
                 )
             },
             {
                 ActionStrings.ELITE_DRUMS_LEFT_CRASH,
                 new ReusableButtonBinding(
-                    ReusableBindingSetTemplates.ELITE_DRUMS[ActionStrings.ELITE_DRUMS_LEFT_CRASH],
+                    ReusableBindingSetTemplates.MIDI_DRUMKIT[ActionStrings.ELITE_DRUMS_LEFT_CRASH],
                     GENERAL_MIDI_CRASH_1
                 )
             },
             {
                 ActionStrings.ELITE_DRUMS_TOM_1,
                 new ReusableButtonBinding(
-                    ReusableBindingSetTemplates.ELITE_DRUMS[ActionStrings.ELITE_DRUMS_TOM_1],
+                    ReusableBindingSetTemplates.MIDI_DRUMKIT[ActionStrings.ELITE_DRUMS_TOM_1],
                     GENERAL_MIDI_HIGH_TOMS
                 )
             },
             {
                 ActionStrings.ELITE_DRUMS_TOM_2,
                 new ReusableButtonBinding(
-                    ReusableBindingSetTemplates.ELITE_DRUMS[ActionStrings.ELITE_DRUMS_TOM_2],
+                    ReusableBindingSetTemplates.MIDI_DRUMKIT[ActionStrings.ELITE_DRUMS_TOM_2],
                     GENERAL_MIDI_LOW_TOMS
                 )
             },
             {
                 ActionStrings.ELITE_DRUMS_TOM_3,
                 new ReusableButtonBinding(
-                    ReusableBindingSetTemplates.ELITE_DRUMS[ActionStrings.ELITE_DRUMS_TOM_3],
+                    ReusableBindingSetTemplates.MIDI_DRUMKIT[ActionStrings.ELITE_DRUMS_TOM_3],
                     GENERAL_MIDI_FLOOR_TOMS
                 )
             },
             {
                 ActionStrings.ELITE_DRUMS_RIDE,
                 new ReusableButtonBinding(
-                    ReusableBindingSetTemplates.ELITE_DRUMS[ActionStrings.ELITE_DRUMS_RIDE],
+                    ReusableBindingSetTemplates.MIDI_DRUMKIT[ActionStrings.ELITE_DRUMS_RIDE],
                     GENERAL_MIDI_RIDES
                 )
             },
             {
                 ActionStrings.ELITE_DRUMS_RIGHT_CRASH,
                 new ReusableButtonBinding(
-                    ReusableBindingSetTemplates.ELITE_DRUMS[ActionStrings.ELITE_DRUMS_RIGHT_CRASH],
+                    ReusableBindingSetTemplates.MIDI_DRUMKIT[ActionStrings.ELITE_DRUMS_RIGHT_CRASH],
                     GENERAL_MIDI_CRASH_2
                 )
             },
             {
                 ActionStrings.ELITE_DRUMS_4L_RED,
                 new ReusableButtonBinding(
-                    ReusableBindingSetTemplates.ELITE_DRUMS[ActionStrings.ELITE_DRUMS_4L_RED],
+                    ReusableBindingSetTemplates.MIDI_DRUMKIT[ActionStrings.ELITE_DRUMS_4L_RED],
                     GENERAL_MIDI_SNARES
                 )
             },
             {
                 ActionStrings.ELITE_DRUMS_4L_YTOM,
                 new ReusableButtonBinding(
-                    ReusableBindingSetTemplates.ELITE_DRUMS[ActionStrings.ELITE_DRUMS_4L_YTOM],
+                    ReusableBindingSetTemplates.MIDI_DRUMKIT[ActionStrings.ELITE_DRUMS_4L_YTOM],
                     GENERAL_MIDI_HIGH_TOMS
                 )
             },
             {
                 ActionStrings.ELITE_DRUMS_4L_BTOM,
                 new ReusableButtonBinding(
-                    ReusableBindingSetTemplates.ELITE_DRUMS[ActionStrings.ELITE_DRUMS_4L_BTOM],
+                    ReusableBindingSetTemplates.MIDI_DRUMKIT[ActionStrings.ELITE_DRUMS_4L_BTOM],
                     GENERAL_MIDI_LOW_TOMS
                 )
             },
             {
                 ActionStrings.ELITE_DRUMS_4L_GTOM,
                 new ReusableButtonBinding(
-                    ReusableBindingSetTemplates.ELITE_DRUMS[ActionStrings.ELITE_DRUMS_4L_GTOM],
+                    ReusableBindingSetTemplates.MIDI_DRUMKIT[ActionStrings.ELITE_DRUMS_4L_GTOM],
                     GENERAL_MIDI_FLOOR_TOMS
                 )
             },
             {
                 ActionStrings.ELITE_DRUMS_4L_YCYM,
                 new ReusableButtonBinding(
-                    ReusableBindingSetTemplates.ELITE_DRUMS[ActionStrings.ELITE_DRUMS_4L_YCYM],
+                    ReusableBindingSetTemplates.MIDI_DRUMKIT[ActionStrings.ELITE_DRUMS_4L_YCYM],
                     GENERAL_MIDI_HI_HATS
                 )
             },
             {
                 ActionStrings.ELITE_DRUMS_4L_BCYM,
                 new ReusableButtonBinding(
-                    ReusableBindingSetTemplates.ELITE_DRUMS[ActionStrings.ELITE_DRUMS_4L_BCYM],
+                    ReusableBindingSetTemplates.MIDI_DRUMKIT[ActionStrings.ELITE_DRUMS_4L_BCYM],
                     GENERAL_MIDI_RIDES
                 )
             },
             {
                 ActionStrings.ELITE_DRUMS_4L_GCYM,
                 new ReusableButtonBinding(
-                    ReusableBindingSetTemplates.ELITE_DRUMS[ActionStrings.ELITE_DRUMS_4L_GCYM],
+                    ReusableBindingSetTemplates.MIDI_DRUMKIT[ActionStrings.ELITE_DRUMS_4L_GCYM],
                     GENERAL_MIDI_CRASHES
                 )
             },
             {
                 ActionStrings.ELITE_DRUMS_5L_RED,
                 new ReusableButtonBinding(
-                    ReusableBindingSetTemplates.ELITE_DRUMS[ActionStrings.ELITE_DRUMS_5L_RED],
+                    ReusableBindingSetTemplates.MIDI_DRUMKIT[ActionStrings.ELITE_DRUMS_5L_RED],
                     GENERAL_MIDI_SNARES
                 )
             },
             {
                 ActionStrings.ELITE_DRUMS_5L_BLUE,
                 new ReusableButtonBinding(
-                    ReusableBindingSetTemplates.ELITE_DRUMS[ActionStrings.ELITE_DRUMS_5L_BLUE],
+                    ReusableBindingSetTemplates.MIDI_DRUMKIT[ActionStrings.ELITE_DRUMS_5L_BLUE],
                     GENERAL_MIDI_HIGH_TOMS.Concat(GENERAL_MIDI_LOW_TOMS).ToList()
                 )
             },
             {
                 ActionStrings.ELITE_DRUMS_5L_GREEN,
                 new ReusableButtonBinding(
-                    ReusableBindingSetTemplates.ELITE_DRUMS[ActionStrings.ELITE_DRUMS_5L_GREEN],
+                    ReusableBindingSetTemplates.MIDI_DRUMKIT[ActionStrings.ELITE_DRUMS_5L_GREEN],
                     GENERAL_MIDI_FLOOR_TOMS
                 )
             },
             {
                 ActionStrings.ELITE_DRUMS_5L_YELLOW,
                 new ReusableButtonBinding(
-                    ReusableBindingSetTemplates.ELITE_DRUMS[ActionStrings.ELITE_DRUMS_5L_YELLOW],
+                    ReusableBindingSetTemplates.MIDI_DRUMKIT[ActionStrings.ELITE_DRUMS_5L_YELLOW],
                     GENERAL_MIDI_HI_HATS
                 )
             },
             {
                 ActionStrings.ELITE_DRUMS_5L_ORANGE,
                 new ReusableButtonBinding(
-                    ReusableBindingSetTemplates.ELITE_DRUMS[ActionStrings.ELITE_DRUMS_5L_ORANGE],
+                    ReusableBindingSetTemplates.MIDI_DRUMKIT[ActionStrings.ELITE_DRUMS_5L_ORANGE],
                     GENERAL_MIDI_CRASHES.Concat(GENERAL_MIDI_RIDES).ToList()
                 )
             },

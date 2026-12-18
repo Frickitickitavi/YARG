@@ -7,7 +7,7 @@ namespace YARG.Input.Bindings
 
     public static partial class ReusableBindingSetTemplates
     {
-        public static Dictionary<string, InputActionInfo> FIVE_FRET_GUITAR = new()
+        private static Dictionary<string, InputActionInfo> FIVE_FRET_GUITAR_BINDINGS = new()
         {
             { ActionStrings.FIVE_FRET_GREEN,          new(ActionStrings.FIVE_FRET_GREEN,        BindingType.Button,             (int) GuitarAction.GreenFret) },
             { ActionStrings.FIVE_FRET_RED,            new(ActionStrings.FIVE_FRET_RED,          BindingType.Button,             (int) GuitarAction.RedFret) },
@@ -26,5 +26,7 @@ namespace YARG.Input.Bindings
             { ActionStrings.FIVE_FRET_SOLO_BLUE,      new(ActionStrings.FIVE_FRET_SOLO_BLUE,    BindingType.Button,             (int) GuitarAction.SoloBlueFret,      false) },
             { ActionStrings.FIVE_FRET_SOLO_ORANGE,    new(ActionStrings.FIVE_FRET_SOLO_ORANGE,  BindingType.Button,             (int) GuitarAction.SoloOrangeFret,    false) },
         };
+
+        public static ReusableBindingSetTemplate FIVE_FRET_GUITAR = new(FIVE_FRET_GUITAR_BINDINGS);
     }
 }

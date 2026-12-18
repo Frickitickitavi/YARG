@@ -6,7 +6,20 @@ namespace YARG.Input.Bindings
 {
     public static partial class ReusableBindingSetTemplates
     {
-        public static Dictionary<string, InputActionInfo> ELITE_DRUMS = new()
+        private const string GROUP_GLOBAL_DRUMS = "GlobalDrums";
+        private const string GROUP_ELITE_DRUMS = "EliteDrums";
+        private const string GROUP_4L_DRUMS = "FourLaneDrums";
+        private const string GROUP_5L_DRUMS = "FiveLaneDrums";
+
+        private static List<string> MIDI_DRUMKIT_GROUPINGS = new()
+        {
+            GROUP_GLOBAL_DRUMS,
+            GROUP_ELITE_DRUMS,
+            GROUP_4L_DRUMS,
+            GROUP_5L_DRUMS,
+        };
+
+        private static Dictionary<string, InputActionInfo> MIDI_DRUMKIT_BINDINGS = new()
         {
             // Kicks are bound universally across drum formats
             { ActionStrings.DRUMS_KICK,                new(ActionStrings.DRUMS_KICK,                  BindingType.Impulse, (int)EliteDrumsAction.Kick)},
@@ -38,5 +51,7 @@ namespace YARG.Input.Bindings
             { ActionStrings.ELITE_DRUMS_5L_YELLOW,     new(ActionStrings.ELITE_DRUMS_5L_YELLOW,       BindingType.Impulse, (int)EliteDrumsAction.FiveLaneYellowCymbal) },
             { ActionStrings.ELITE_DRUMS_5L_ORANGE,     new(ActionStrings.ELITE_DRUMS_5L_ORANGE,       BindingType.Impulse, (int)EliteDrumsAction.FiveLaneOrangeCymbal) },
         };
+
+        public static ReusableBindingSetTemplate MIDI_DRUMKIT = new(MIDI_DRUMKIT_BINDINGS, MIDI_DRUMKIT_GROUPINGS);
     }
 }

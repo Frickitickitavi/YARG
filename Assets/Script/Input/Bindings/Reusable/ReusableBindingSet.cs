@@ -65,7 +65,7 @@ namespace YARG.Input.Bindings
 
             var template = ReusableBindingSetTemplates.GetTemplate(Mode);
 
-            foreach (var (key, info) in template)
+            foreach (var (key, info) in template.Bindings)
             {
                 if (serialized.Bindings.TryGetValue(key, out var binding))
                 {

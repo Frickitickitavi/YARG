@@ -134,7 +134,7 @@ namespace YARG.Menu.Dialogs
 
             var template = ReusableBindingSetTemplates.GetTemplate(mode);
 
-            foreach (var action in template.Values)
+            foreach (var action in template.Bindings.Values)
             {
                 _state = State.Waiting;
                 // Get the key highlight

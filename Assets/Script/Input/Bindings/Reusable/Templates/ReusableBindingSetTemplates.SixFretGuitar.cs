@@ -10,7 +10,7 @@ namespace YARG.Input.Bindings
 
     public static partial class ReusableBindingSetTemplates
     {
-        public static Dictionary<string, InputActionInfo> SIX_FRET_GUITAR = new()
+        private static Dictionary<string, InputActionInfo> SIX_FRET_GUITAR_BINDINGS = new()
         {
             { ActionStrings.SIX_FRET_BLACK_1,  new(ActionStrings.SIX_FRET_BLACK_1,    BindingType.Button, (int) GuitarAction.Black1Fret) },
             { ActionStrings.SIX_FRET_BLACK_2,  new(ActionStrings.SIX_FRET_BLACK_2,    BindingType.Button, (int) GuitarAction.Black2Fret) },
@@ -23,7 +23,8 @@ namespace YARG.Input.Bindings
             { ActionStrings.GUITAR_STRUM_DOWN,        new(ActionStrings.GUITAR_STRUM_DOWN,      ActionStrings.GUITAR_STRUM_UP,  BindingType.Button,             (int) GuitarAction.StrumDown) },
             { ActionStrings.GUITAR_STAR_POWER,        new(ActionStrings.GUITAR_STAR_POWER,      BindingType.Button,             (int) GuitarAction.StarPower) },
             { ActionStrings.GUITAR_WHAMMY,            new(ActionStrings.GUITAR_WHAMMY,          BindingType.Axis,               (int) GuitarAction.Whammy) },
-
         };
+
+        public static ReusableBindingSetTemplate SIX_FRET_GUITAR = new(SIX_FRET_GUITAR_BINDINGS);
     }
 }
